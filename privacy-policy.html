@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MonoWrite — Privacy Policy / 개인정보처리방침</title>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: #ffffff;
+      color: #000000;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid #000;
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: 0.04em;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #333;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      border-left: 4px solid #000;
+      padding-left: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #000;
+      margin: 44px 0;
+    }
+    code {
+      background: #f2f2f2;
+      padding: 2px 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    .box {
+      border: 1.5px solid #000;
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MonoWrite 개인정보처리방침 (Privacy Policy)</h1>
+      <div class="meta">
+        앱 패키지 / Bundle ID: <code>com.monowrite.eink</code> · 시행일: 2026-12-05
+      </div>
+    </header>
+
+    <section lang="ko">
+      <div class="box">
+        <strong>요약:</strong> MonoWrite는 개발자 서버로 사용자의 문서나 개인정보를 수집·저장·공유하지 않습니다.
+        작성한 마크다운 문서와 설정은 기기 내부에만 저장됩니다.
+      </div>
+
+      <h2>1. 수집하는 개인정보</h2>
+      <p>
+        MonoWrite는 회원가입을 요구하지 않으며, 개발자가 운영하는 서버로 사용자의 이름, 이메일, 기기 식별자,
+        분석 로그 또는 문서 내용을 수집하지 않습니다. 광고 SDK 및 제3자 추적 도구를 포함하지 않습니다.
+      </p>
+
+      <h2>2. 기기 내 로컬 저장소</h2>
+      <ul>
+        <li>작성한 마크다운(<code>.md</code>) 파일은 기기 내부 저장소(Android: <code>Android/data/com.monowrite.eink/files/InkPad/</code>, iOS: <code>Documents/InkPad/</code>)에 저장됩니다.</li>
+        <li>편집기 환경설정 및 사용자가 직접 입력한 Notion 연동 설정(Integration Token, Database ID)은 기기 내 WebView 로컬 저장소에만 보관되며, 클라우드 자동 백업에서 제외됩니다.</li>
+      </ul>
+
+      <h2>3. 외부 서비스 통신 (사용자 선택 기능)</h2>
+      <ul>
+        <li>
+          <strong>Notion API (<code>https://api.notion.com</code>):</strong>
+          사용자가 Notion 내보내기(Push) 또는 연결 테스트 기능을 직접 실행한 경우에만, 사용자가 입력한
+          Notion Integration Token과 선택한 문서 내용이 HTTPS(TLS) 암호화 연결을 통해 Notion 서버로 직접 전송됩니다.
+          전송된 데이터는 Notion의 개인정보처리방침에 따라 처리됩니다.
+        </li>
+        <li>
+          <strong>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>):</strong>
+          편집기 서체 로딩을 위해 네트워크가 연결된 경우 정적 폰트 리소스를 요청할 수 있습니다.
+        </li>
+      </ul>
+
+      <h2>4. 데이터 삭제 방법</h2>
+      <ul>
+        <li>앱 내에서 개별 마크다운 문서를 삭제하거나 Notion 연동 정보를 지울 수 있습니다.</li>
+        <li>기기 설정에서 MonoWrite 앱 데이터를 삭제하거나 앱을 제거하면 기기에 저장된 모든 설정과 로컬 문서가 삭제됩니다.</li>
+      </ul>
+
+      <h2>5. 문의처</h2>
+      <p>
+        개인정보처리방침 관련 문의:
+        <strong>codibara.dev@gmail.com</strong>
+      </p>
+    </section>
+
+    <hr />
+
+    <section lang="en">
+      <div class="box">
+        <strong>Summary:</strong> MonoWrite does not collect, store, or share your notes or personal data on developer servers.
+        All Markdown notes and settings remain stored locally on your device.
+      </div>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        MonoWrite does not require an account and does not collect personal information, device identifiers,
+        analytics, crash telemetry, or document content on any developer-operated server.
+        The app contains no advertising or third-party tracking SDKs.
+      </p>
+
+      <h2>2. Local On-Device Storage</h2>
+      <ul>
+        <li>Markdown (<code>.md</code>) files are stored locally on your device (Android: <code>Android/data/com.monowrite.eink/files/InkPad/</code>, iOS: <code>Documents/InkPad/</code>).</li>
+        <li>Editor preferences and any user-entered Notion credentials (Integration Token and Database ID) are stored exclusively on-device in local storage and excluded from Android cloud backups.</li>
+      </ul>
+
+      <h2>3. Optional External Network Requests</h2>
+      <ul>
+        <li>
+          <strong>Notion API (<code>https://api.notion.com</code>):</strong>
+          Only when you explicitly trigger Notion connection test or page export, your entered Notion Integration Token
+          and selected document content are transmitted directly from your device to Notion over HTTPS (TLS).
+          Data sent to Notion is governed by Notion's Privacy Policy.
+        </li>
+        <li>
+          <strong>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>):</strong>
+          When online, the WebView may fetch web font assets for editor typography.
+        </li>
+      </ul>
+
+      <h2>4. Data Deletion</h2>
+      <ul>
+        <li>You can delete individual documents or clear your Notion settings directly inside the app.</li>
+        <li>Clearing app storage in device settings or uninstalling MonoWrite removes all locally stored app data.</li>
+      </ul>
+
+      <h2>5. Contact</h2>
+      <p>
+        For privacy inquiries, contact:
+        <strong>codibara.dev@gmail.com</strong>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
