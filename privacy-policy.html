@@ -88,8 +88,8 @@
 
       <h2>2. 기기 내 로컬 저장소</h2>
       <ul>
-        <li>작성한 마크다운(<code>.md</code>) 파일은 기기 내부 저장소(Android: <code>Android/data/com.monowrite.eink/files/InkPad/</code>, iOS: <code>Documents/InkPad/</code>)에 저장됩니다.</li>
-        <li>편집기 환경설정 및 사용자가 직접 입력한 Notion 연동 설정(Integration Token, Database ID)은 기기 내 WebView 로컬 저장소에만 보관되며, 클라우드 자동 백업에서 제외됩니다.</li>
+        <li>작성한 마크다운(<code>.md</code>) 파일은 기기 내부 저장소(Android: <code>Documents/MonoWrite/</code> 또는 공용 저장소 접근 불가 시 앱 전용 저장소, iOS: <code>Documents/InkPad/</code>)에 저장됩니다.</li>
+        <li>편집기 환경설정 및 사용자가 직접 입력한 Notion 연동 설정(Integration Token, Database ID)은 기기 내 로컬 저장소(Android <code>SharedPreferences</code>, iOS 앱 로컬 저장소)에만 보관되며, Android 클라우드 자동 백업에서 제외(<code>allowBackup="false"</code> 및 <code>data_extraction_rules.xml</code>)됩니다.</li>
       </ul>
 
       <h2>3. 외부 서비스 통신 (사용자 선택 기능)</h2>
@@ -102,7 +102,7 @@
         </li>
         <li>
           <strong>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>):</strong>
-          편집기 서체 로딩을 위해 네트워크가 연결된 경우 정적 폰트 리소스를 요청할 수 있습니다.
+          웹 및 iOS WebView 환경에서 네트워크가 연결된 경우 편집기 서체 로딩을 위해 정적 폰트 리소스를 요청할 수 있습니다. (Android 네이티브 앱은 기기 시스템 고정폭 폰트를 오프라인으로 사용하며 폰트 네트워크 요청을 하지 않습니다.)
         </li>
       </ul>
 
@@ -136,8 +136,8 @@
 
       <h2>2. Local On-Device Storage</h2>
       <ul>
-        <li>Markdown (<code>.md</code>) files are stored locally on your device (Android: <code>Android/data/com.monowrite.eink/files/InkPad/</code>, iOS: <code>Documents/InkPad/</code>).</li>
-        <li>Editor preferences and any user-entered Notion credentials (Integration Token and Database ID) are stored exclusively on-device in local storage and excluded from Android cloud backups.</li>
+        <li>Markdown (<code>.md</code>) files are stored locally on your device (Android: <code>Documents/MonoWrite/</code> or app-private storage if public storage is unavailable; iOS: <code>Documents/InkPad/</code>, accessible in the iOS Files app).</li>
+        <li>Editor preferences and any user-entered Notion credentials (Integration Token and Database ID) are stored exclusively on-device in local storage (Android <code>SharedPreferences</code> / iOS local app storage) and excluded from Android cloud backups (<code>allowBackup="false"</code> and <code>data_extraction_rules.xml</code>).</li>
       </ul>
 
       <h2>3. Optional External Network Requests</h2>
@@ -150,7 +150,7 @@
         </li>
         <li>
           <strong>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>):</strong>
-          When online, the WebView may fetch web font assets for editor typography.
+          When online, the Web and iOS WebView editions may fetch web font assets for editor typography. (The native Android app uses system monospace fonts offline and makes no font network requests.)
         </li>
       </ul>
 
